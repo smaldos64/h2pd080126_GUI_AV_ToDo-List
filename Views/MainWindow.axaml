@@ -35,6 +35,7 @@
               <!--  Note how we use the Root-Grid to get the MainViewModel here. As we use compiled bindings we have to cast the DataContext  -->
               <Button Command="{Binding #Root.((vm:MainViewModel)DataContext).RemoveItemCommand}"
                       CommandParameter="{Binding .}"
+                      <!-- Send det aktuelle item til RemoveItemCommand -->
                       Grid.Column="1">
                 <StackPanel Orientation="Horizontal" Spacing="6">
                   <TextBlock Text="Delete" VerticalAlignment="Center" />
